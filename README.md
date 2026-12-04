@@ -16,25 +16,6 @@ An interactive Power BI dashboard that analyzes restaurant data from Zomato to u
 
 ---
 
-## 📸 Dashboard Snapshots
-
-### 🍽️ Cuisine Popularity & Ratings
-
-![Cuisine Insights](images/cuisine_insights.png)
-
----
-
-### 🌍 Geographic Distribution of Restaurants
-
-![Geo Map](images/geo_map.png)
-
----
-
-### 💰 Cost for Two vs. Rating Comparison
-
-![Cost Ratings](images/cost_ratings.png)
-
----
 
 ## 📌 Features
 
