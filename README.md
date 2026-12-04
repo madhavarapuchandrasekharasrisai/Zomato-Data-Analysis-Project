@@ -1,6 +1,5 @@
 # 📊 Zomato Data Analysis with Power BI
 
-![Dashboard Preview](images/dashboard_preview.png)
 
 An interactive Power BI dashboard that analyzes restaurant data from Zomato to uncover insights about customer behavior, cuisine popularity, pricing trends, and restaurant ratings across cities and countries.
 
